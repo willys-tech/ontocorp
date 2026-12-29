@@ -1,0 +1,5 @@
+﻿dept_source_id,department_id,name,head_hr_id
+D010,D-101,기획팀,E008
+D020,D-102,영업팀,E012
+D030,D-103,재무팀,E015
+D040,D-104,개발팀,E018

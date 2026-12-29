@@ -1,0 +1,10 @@
+PREFIX oc: <https://example.org/ontocorp/schema#>
+PREFIX id: <https://example.org/ontocorp/>
+SELECT ?request ?trip ?person ?name ?department ?deptName ?destination ?start ?end ?status WHERE {
+  BIND(id:Q-101 AS ?request)
+  ?request oc:forTrip ?trip ; oc:requestedBy ?person ; oc:status ?status .
+  ?person oc:name ?name ; oc:belongsTo ?department .
+  ?department oc:name ?deptName .
+  ?trip oc:traveler ?person ; oc:destination ?place ; oc:startDate ?start ; oc:endDate ?end .
+  ?place oc:name ?destination .
+}

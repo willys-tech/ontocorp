@@ -1,0 +1,7 @@
+PREFIX oc: <https://example.org/ontocorp/schema#>
+SELECT ?status (COUNT(?request) AS ?count) WHERE {
+  ?request a oc:TravelRequest ;
+           oc:status ?status .
+}
+GROUP BY ?status
+ORDER BY DESC(?count)

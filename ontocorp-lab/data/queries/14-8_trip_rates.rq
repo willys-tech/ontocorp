@@ -1,0 +1,11 @@
+PREFIX oc: <https://example.org/ontocorp/schema#>
+SELECT ?trip ?name ?destination ?amount WHERE {
+  ?trip a oc:DomesticTrip ;
+        oc:traveler ?person ;
+        oc:destination ?place .
+  ?person oc:name ?name .
+  ?place oc:name ?destination .
+  ?rate oc:appliesTo ?place ;
+        oc:amount ?amount .
+}
+ORDER BY ?trip

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ontocorp-rag": {
+      "command": "docker",
+      "args": ["compose", "-f", "C:\\ontocorp-lab\\compose.yaml",
+               "exec", "-T", "admin", "python", "-m", "app.rag_mcp"]
+    }
+  }
+}

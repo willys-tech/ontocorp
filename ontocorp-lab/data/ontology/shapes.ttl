@@ -1,0 +1,15 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix oc: <https://example.org/ontocorp/schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+oc:RequestShape a sh:NodeShape ; sh:targetClass oc:TravelRequest ;
+  sh:property [ sh:path oc:requestedBy ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:message "신청자 관계가 정확히 하나 필요합니다."@ko ] ;
+  sh:property [ sh:path oc:forTrip ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:message "대상 출장 관계가 정확히 하나 필요합니다."@ko ] .
+oc:TripShape a sh:NodeShape ; sh:targetClass oc:DomesticTrip ;
+  sh:property [ sh:path oc:traveler ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:message "출장자가 정확히 하나 필요합니다."@ko ] ;
+  sh:property [ sh:path oc:startDate ; sh:minCount 1 ; sh:datatype xsd:date ;
+                sh:message "시작일은 xsd:date여야 합니다."@ko ] ;
+  sh:property [ sh:path oc:endDate ; sh:minCount 1 ; sh:datatype xsd:date ;
+                sh:message "종료일은 xsd:date여야 합니다."@ko ] .

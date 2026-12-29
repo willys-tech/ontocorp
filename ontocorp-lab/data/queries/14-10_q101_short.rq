@@ -1,0 +1,7 @@
+PREFIX oc: <https://example.org/ontocorp/schema#>
+PREFIX id: <https://example.org/ontocorp/>
+SELECT ?trip ?person ?department WHERE {
+  id:Q-101 oc:forTrip ?trip ;
+           oc:requestedBy ?person .
+  ?person oc:belongsTo ?department .
+}

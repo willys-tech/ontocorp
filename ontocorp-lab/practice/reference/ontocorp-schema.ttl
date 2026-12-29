@@ -1,0 +1,44 @@
+@prefix oc: <https://example.org/ontocorp/schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://example.org/ontocorp/schema> a owl:Ontology .
+
+oc:Employee a owl:Class .
+oc:Department a owl:Class .
+oc:Position a owl:Class .
+oc:BusinessTrip a owl:Class .
+oc:DomesticTrip a owl:Class .
+oc:Destination a owl:Class .
+oc:TravelRequest a owl:Class .
+oc:Approval a owl:Class .
+oc:TravelPolicy a owl:Class .
+oc:RegulationClause a owl:Class .
+oc:RateStandard a owl:Class .
+
+oc:belongsTo a owl:ObjectProperty .
+oc:hasPosition a owl:ObjectProperty .
+oc:headedBy a owl:ObjectProperty .
+oc:traveler a owl:ObjectProperty .
+oc:destination a owl:ObjectProperty .
+oc:requestedBy a owl:ObjectProperty .
+oc:forTrip a owl:ObjectProperty .
+oc:hasApproval a owl:ObjectProperty .
+oc:approvedBy a owl:ObjectProperty .
+oc:appliesTo a owl:ObjectProperty .
+oc:basedOn a owl:ObjectProperty .
+oc:partOf a owl:ObjectProperty .
+
+oc:name a owl:DatatypeProperty .
+oc:sourceId a owl:DatatypeProperty .
+oc:startDate a owl:DatatypeProperty .
+oc:endDate a owl:DatatypeProperty .
+oc:status a owl:DatatypeProperty .
+oc:amount a owl:DatatypeProperty .
+oc:unit a owl:DatatypeProperty .
+oc:clauseText a owl:DatatypeProperty .
+oc:policyVersion a owl:DatatypeProperty .
+oc:effectiveDateStatus a owl:DatatypeProperty .
+oc:approvalDateStatus a owl:DatatypeProperty .
+
+oc:DomesticTrip rdfs:subClassOf oc:BusinessTrip .
